@@ -14,9 +14,9 @@ It's a lot of manipulation, but in photos when you think of holding a masterpiec
 The main principle is as follows:
 
 1. Activation of the .JPG + .RAW option;
-2. Development of Raw files to JPG with Rawtherapie;
+2. Development of Raw files to JPG with [RawTherapee](https://www.rawtherapee.com/);
 3. Use exif data for the angle and position of the differents picture;
-4. Final assembly with Hugin;
+4. Final assembly with [Hugin](http://hugin.sourceforge.net/);
 5. Sharing the Sphere with ExhibMyDrone.
 
 On the SD card, we therefore have the 26 images in two formats, the JPG which does not interest us because with a size of 2000x1500pixels and the .dng files which are the Raw that we are going to develop.
