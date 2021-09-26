@@ -57,7 +57,7 @@ Before launching Hugin you have to set up a script to do a pre-processing and es
 
 On the Dji Mini air 2 the exif data allowing to know the orientation of the camera at the time of the shooting are contained in the "Gimbal ..." Tags
 
-The DJI_assistant file is available here
+The DJI_assistant file is available here [dji-30.assistant](http://www.wse.fr/How-TO/dji-30.assistant)
 
 Many thanks to [T. Modes (Thomas) sur le groupe de discution Hugin-ptx](https://groups.google.com/g/hugin-ptx/c/Af7TG2Bq-ko/m/WzqwzGigHAAJ) for debugging me and especially providing this dji_assistant script
 
