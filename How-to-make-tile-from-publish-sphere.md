@@ -4,7 +4,7 @@ To do this we will start from the high resolution sphere of [Tutorial assembly D
 
 The manipulations can easily be done with gimp, except the final cutting.
 
-The easiest way is to use imagick which allows you to do all the operations automatically.
+The easiest way is to use [ImageMagick](https://imagemagick.org/) which allows you to do all the operations automatically.
 
 
 First the principle:
@@ -64,7 +64,7 @@ Pour ce faire nous allons partir de la sphère haute résolution du tutoriel [Tu
 
 Les manipulations peuvent aisément se faire avec gimp, sauf le découpage finale. 
 
-Le plus simple c'est d'utiliser imagick qui permet de faire toutes les opérations de façon automatisée.
+Le plus simple c'est d'utiliser [ImageMagick](https://imagemagick.org/) qui permet de faire toutes les opérations de façon automatisée.
 
 D'abord le principe : 
 
@@ -81,4 +81,4 @@ Nous allons donc procéder en 4 étapes.
 
 Un petit shell (sans filet car pas de contrôle de paramètre ou autre peut faire le travail en automatique)
 
-Il est disponible ici ce sont les commandes qui y figure que l'on va exécuter pas à pas. 
+Il est disponible ici ce sont les commandes qui y figurent que l'on va exécuter pas à pas. 
