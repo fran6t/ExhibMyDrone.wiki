@@ -24,6 +24,7 @@ A small shell (be carrefully because no parameter control or the like can do the
 It is available here; these are the commands which appear there that we will execute step by step.
 
 Shell 
+```
 #!/bin/sh
 filename=$1
 filesource="${filename%.jpg}"
@@ -49,9 +50,7 @@ mkdir "$filesource".d/tiles
 echo "convert $file16K8K -crop 1000x1000 $filesource.d/tiles/tile_%04d.jpg \n"
 convert "$file16K8K" -crop 1000x1000 "$filesource".d/tiles/tile_%04d.jpg
 
-````
-
-````
+```
 
 
 
