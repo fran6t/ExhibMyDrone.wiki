@@ -6,8 +6,6 @@ The manipulations can easily be done with gimp, except the final cutting.
 
 The easiest way is to use imagick which allows you to do all the operations automatically.
 
-Les manipulations peuvent aisément se faire avec gimp, sauf le découpage finale. 
-
 
 First the principle:
 
@@ -25,6 +23,35 @@ We will therefore proceed in 3 steps.
 A small shell (be carrefully because no parameter control or the like can do the job automatically)
 It is available here; these are the commands which appear there that we will execute step by step.
 
+Shell 
+#!/bin/sh
+filename=$1
+filesource="${filename%.jpg}"
+file16K="$filesource"16K
+file16K8K="$filesource"16K8K
+filesmall="$filesource".small.jpg
+
+echo "convert -resize 16000x $1 $file16K \n"
+convert -resize 16000x $1 "$file16K"
+
+echo "convert file16K -gravity south -extent 16000x8000 file16K8K \n"
+convert "$file16K" -gravity south -extent 16000x8000 "$file16K8K"
+
+echo "convert $file16K8K -resize 2000x1000 $filesmall \n"
+convert "$file16K8K" -resize 2000x1000 "$filesmall"
+
+echo "mkdir $filesource.d \n"
+mkdir "$filesource".d
+
+echo "mkdir $filesource.d/tiles \n"
+mkdir "$filesource".d/tiles
+
+echo "convert $file16K8K -crop 1000x1000 $filesource.d/tiles/tile_%04d.jpg \n"
+convert "$file16K8K" -crop 1000x1000 "$filesource".d/tiles/tile_%04d.jpg
+
+````
+
+````
 
 
 
