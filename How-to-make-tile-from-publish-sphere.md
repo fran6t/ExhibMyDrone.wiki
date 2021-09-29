@@ -38,8 +38,8 @@ convert -resize 16000x $1 "$file16K"
 echo "convert file16K -gravity south -extent 16000x8000 file16K8K \n"
 convert "$file16K" -gravity south -extent 16000x8000 "$file16K8K"
 
-echo "convert $file16K8K -resize 2000x1000 $filesmall \n"
-convert "$file16K8K" -resize 2000x1000 "$filesmall"
+echo "convert $file16K8K -resize 2000x1000 -quality 75 $filesmall \n"
+convert "$file16K8K" -resize 2000x1000 -quality 75 "$filesmall"
 
 echo "mkdir $filesource.d \n"
 mkdir "$filesource".d
@@ -51,8 +51,7 @@ echo "convert $file16K8K -crop 1000x1000 $filesource.d/tiles/tile_%04d.jpg \n"
 convert "$file16K8K" -crop 1000x1000 "$filesource".d/tiles/tile_%04d.jpg
 
 ```
-
-
+Result visible here : [Lake du Tordre made up of 128 tiles](https://d.wse.fr/ExhibMyDrone/PanoDrone/#Spheres%2FTest-Raw-Hugin%2FHow-To%2FTiles)
 
 ***
 
