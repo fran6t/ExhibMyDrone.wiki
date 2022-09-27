@@ -46,7 +46,7 @@ Résolution des deltas: 100% (434/434), fait.
 
 Sur la configuration de mon serveur je dois attribuer la propriété des fichiers que le clonage en fait a l'utilisateur groupe www-data
 
-Pour ce faire je tapes la commandes 
+Pour ce faire je tapes la commande 
 
 /var/www/d.wse.fr/public_html/francis#chown -R www-data:www-data *
 
