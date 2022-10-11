@@ -78,7 +78,7 @@ The following popup opens and Hugin executes all the commands in the DJI_Assista
 
 ![Popup](https://passion.myouaibe.com/public/Drone-HowTo/HT-DNG-to-SPHERE-UHD/09-Popup-runing-Assistant.jpg)
 
-Now that the popup is closed, we check by clicking on "Position" in the "Display" part that the "Roll, X, Y, Z ..." columns are filled in 
+Now that the popup is closed, we check by clicking on "Position" in the "Display" part that the "Roll" columns is filled in 
 
 ![Controf if position is ok](https://passion.myouaibe.com/public/Drone-HowTo/HT-DNG-to-SPHERE-UHD/10-Control-Exif-Positions.jpg)
 
