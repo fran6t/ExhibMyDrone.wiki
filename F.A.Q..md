@@ -1,8 +1,3 @@
-1. Quels fichiers et repertoires pour publier une sphère
-
-[Voir structure d'une sphère](https://github.com/fran6t/ExhibMyDrone/wiki/Structure-of-sphere)
-
-
 # Frequently Asked Questions
 
 ## Table of Contents
