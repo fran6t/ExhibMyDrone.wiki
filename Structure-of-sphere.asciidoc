@@ -47,7 +47,6 @@ https://d.wse.fr/ExhibMyDrone/PanoDrone/pano.php?p=Spheres%2FTest-Raw-Hugin%2FHo
 
 ...
 
-
 source/
 |
 |- stylesheets/
