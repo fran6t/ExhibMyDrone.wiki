@@ -24,6 +24,12 @@ Le fichier à plat est le fichier DJI_0001-DJI_0026.small.jpg
 > Ce sous repertoire devra contenir les images reduites du repertoire src
 
 Dans le cas d'une sphère haute resolution avec tuiles, la structures minimum est le point 1 et 2
+
+
+https://d.wse.fr/ExhibMyDrone/PanoDrone/pano.php?p=Spheres%2FTest-Raw-Hugin%2FHow-To%2FDJI_0001-DJI_0026.small.jpg
+
+...
+
 ├── DJI_0001-DJI_0026.small.d
 │   ├── src
 │   │   ├── DJI_0001.jpg
@@ -39,8 +45,20 @@ Dans le cas d'une sphère haute resolution avec tuiles, la structures minimum es
 │       └── tile_0127.jpg
 └── DJI_0001-DJI_0026.small.jpg
 
->
+...
 
 
-https://d.wse.fr/ExhibMyDrone/PanoDrone/pano.php?p=Spheres%2FTest-Raw-Hugin%2FHow-To%2FDJI_0001-DJI_0026.small.jpg
-
+source/
+|
+|- stylesheets/
+|  |- app.scss _____________________ # App Structure
+|
+|  |- modules/
+|    |- _footer.scss _______________ # Footer
+|    |- _header.scss _______________ # Header
+|
+|  |- base/
+|    |- _base.scss _________________ # Base styles
+|    |- _mixins.scss _______________ # Sass Mixins
+|    |- _type.scss _________________ # Typography
+|    |- _variables.scss ____________ # Variables
