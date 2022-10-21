@@ -1,4 +1,4 @@
-Après avoir obtenu l'image de la sphère, directement de l'export du drone, ou assembléavec hugin a partir des jpg d'origine ou des fichier raw les trois scripts suivants peuvent être utilisé. 
+Après avoir obtenu l'image de la sphère, directement de l'export du drone, ou assemblée avec hugin a partir des jpg d'origines ou des fichiers raw les trois scripts suivants peuvent être utilisés ils permettent d'obtenir un zip avec directement la [Bonne struture](https://github.com/fran6t/ExhibMyDrone/wiki/Structure-of-sphere). 
 
 Les étapes de ces scripts sont :  
 
