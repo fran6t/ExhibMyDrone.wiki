@@ -1,12 +1,12 @@
-Après avoir obtenu l'image de la sphère, directement de l'export du drone, ou assemblée avec hugin a partir des jpg d'origines ou des fichiers raw les trois scripts suivants peuvent être utilisés ils permettent d'obtenir un zip avec directement la [Bonne struture](https://github.com/fran6t/ExhibMyDrone/wiki/Structure-of-sphere). 
+After obtaining the image of the sphere, directly from the export of the drone, or assembled with hugin from the original jpgs or raw files, the following three scripts can be used, they allow you to obtain a zip with the [Good structure](https://github.com/fran6t/ExhibMyDrone/wiki/Structure-of-sphere).
 
-Les étapes de ces scripts sont :  
+The steps of these scripts are:
 
-- 1 création d'un sous repertoire du nom de la sphere avec l'extension .d
-- 2 dans le sous repertoire .d la creation d'un sous repertoire src et d'un sous-repertoire thmb
-- 3 copie des 26 fichier .jpg dans le le sous repertoire src
-- 4 creation de vignette dans le repertoire thmb correpondan aux 26 fichiers .jpg
-- 5 creation d'un zip pouvant être uploader 
+- 1 Creation of a sub -directory of the name of the Sphere with the extension .D
+- 2 In the sub-directory .D the creation of a SRC sub-directory and a Thmb
+- 3 Copy of the 26 .jpg file in the SRC sub -directory
+- 4 Creation of sticker in the THMB Corremy directory at the 26 .jpg files
+- 5 creation of a zip that can be uploaded
 
 minidji.sh
 ```
@@ -117,3 +117,15 @@ mogrify -resize 256x192 -quality 80 -path "$filesource".d/thmb "$filesource".d/s
 echo "zip all file \n"
 zip -r "$filesource".zip "$filesource".small.jpg "$filesource".d
 ```
+
+===========================================================================================================
+Après avoir obtenu l'image de la sphère, directement de l'export du drone, ou assemblée avec hugin a partir des jpg d'origines ou des fichiers raw les trois scripts suivants peuvent être utilisés ils permettent d'obtenir un zip avec directement la [Bonne structure](https://github.com/fran6t/ExhibMyDrone/wiki/Structure-of-sphere). 
+
+Les étapes de ces scripts sont :  
+
+- 1 création d'un sous repertoire du nom de la sphere avec l'extension .d
+- 2 dans le sous repertoire .d la creation d'un sous repertoire src et d'un sous-repertoire thmb
+- 3 copie des 26 fichier .jpg dans le le sous repertoire src
+- 4 creation de vignette dans le repertoire thmb correpondan aux 26 fichiers .jpg
+- 5 creation d'un zip pouvant être uploader 
+
