@@ -1,67 +1,28 @@
-Step-by-step explanation to publish a sphere made up of many tiles thus allowing a progressive display and less instantaneous bandwidth requirements.
+Step-by-step explanation for publishing a sphere made up of many tiles, thus allowing progressive display and lower instantaneous bandwidth requirements.
 
-To do this we will start from the high resolution sphere of [Tutorial assembly Dji Mini Air 2 raw to Sphere with Rawtherapee and Hugin stepby step](https://github.com/fran6t/ExhibMyDrone/wiki/Tutorial-assembly-Dji-Mini-Air-2-raw-to-Sphere-with-Rawtherapee-and-Hugin-step-by-step)
+To do this we will start from the high resolution sphere of the tutorial [Tutorial assembly Dji Mini Air 2 raw to Sphere with Rawtherapee and Hugin stepby step](https://github.com/fran6t/ExhibMyDrone/wiki/Tutorial-assembly-Dji -Mini-Air-2-raw-to-Sphere-with-Rawtherapee-and-Hugin-step-by-step)
 
-The manipulations can easily be done with gimp, except the final cutting.
+The manipulations can easily be done with gimp, except the final cut.
 
-The easiest way is to use [ImageMagick](https://imagemagick.org/) which allows you to do all the operations automatically.
-
+The easiest way is to use [ImageMagick](https://imagemagick.org/) which allows you to do all the operations in an automated way.
 
 First the principle:
 
-Tile display needs a starting image with a 1/2 format such as 16384x8192 pixels.
+The tile display needs a starting image with a 1/2 format such as 16384x8192 pixels.
 
-In the tutorial we saw that we get a sphere which measures 17054x6029 pixels.
+In the tutorial we saw that we get a sphere that measures 17054x6029 pixels.
 
-We will therefore proceed in 3 steps.
+We will therefore proceed in 4 steps.
 
-1. Reduce the image to 16384 pixels without distortion (so many vertical pixels will be missing)
+1. Decrease the image in 16384 pixels without deformation (there will therefore be a lot of pixels missing vertically)
 2. Add a white band on the upper part of the image in order to obtain 8192 pixels in height
-3. Creation of a low resolution background image which as the display progresses will be covered with high definition tiles
-4. Create the 128 tiles by cutting the 16384x8192 image into a 1024x1024 square
+3. Creation of a low resolution background image which, as the display progresses, will be covered with high definition tiles
+4. Creation of the 128 tiles by cutting the 16384x8192 image into a 1024x1024 square
 
-A small shell (be carrefully because no parameter control or the like can do the job automatically)
-It is available here; these are the commands which appear there that we will execute step by step.
 
-Shell 
-```
-#!/bin/sh
-filename=$1
-filesource="${filename%.jpg}"
-file16K="$filesource"16K
-file16K8K="$filesource"16K8K
-filesmall="$filesource".small.jpg
+3 small shells (without net because no parameter control or other can do the job automatically)
 
-#echo "convert -resize 16384x $1 $file16K \n"
-convert -resize 16384x $1 "$file16K"
-
-#echo "convert file16K -gravity south -extent 16384x8192 file16K8K \n"
-convert "$file16K" -gravity south -extent 16384x8192 "$file16K8K"
-
-#echo "convert $file16K8K -resize 2000x1000 -quality 75 $filesmall \n"
-convert "$file16K8K" -resize 2000x1000 -quality 75 "$filesmall"
-
-#echo "mkdir $filesource.d \n"
-mkdir "$filesource".d
-
-#echo "mkdir $filesource.d/tiles \n"
-mkdir "$filesource".d/tiles
-
-#echo "convert $file16K8K -crop 1024x1024 $filesource.d/tiles/tile_%04d.jpg \n"
-convert "$file16K8K" -crop 1024x1024 "$filesource".d/tiles/tile_%04d.jpg
-
-#echo "mkdir $filesource.d/src \n"
-mkdir "$filesource".d/src
-cp DJI_00* "$filesource".d/src
-
-echo "mkdir $filesource.d/thmb \n"
-mkdir "$filesource".d/thmb
-mogrify -resize 256x192 -quality 80 -path "$filesource".d/thmb "$filesource".d/src/*.jpg
-
-echo "zip all file \n"
-zip -r "$filesource".zip "$filesource".small.jpg "$filesource".d
-```
-Result visible here : [Lake du Tordre made up of 128 tiles](https://d.wse.fr/ExhibMyDrone/PanoDrone/#Spheres%2FTest-Raw-Hugin%2FHow-To%2FTiles)
+They are available [here](https://github.com/fran6t/ExhibMyDrone/wiki/Batch-or-script-generate-publishing-sphere) these are the commands that appear there that we will execute step by step.
 
 ***
 
@@ -73,7 +34,7 @@ Pour ce faire nous allons partir de la sphère haute résolution du tutoriel [Tu
 
 Les manipulations peuvent aisément se faire avec gimp, sauf le découpage finale. 
 
-Le plus simple c'est d'utiliser [ImageMagick](https://imagemagick.org/) qui permet de faire toutes les opérations de façon automatisée.
+Le plus simple c'est d'utiliser [ImageMagick](https://imagemagick.org/) qui permet de faire toutes les opérations de façon automatisées.
 
 D'abord le principe : 
 
@@ -88,6 +49,7 @@ Nous allons donc procéder en 4 étapes.
 3. Création d'une image de fond de basse résolution qui au fur et à mesure de l'affichage va se couvrir des tuiles hautes définition
 4. Création des 128 tuiles en découpant l'image 16384x8192 en carré de 1024x1024 
 
-Un petit shell (sans filet car pas de contrôle de paramètre ou autre peut faire le travail en automatique)
 
-Il est disponible ici ce sont les commandes qui y figurent que l'on va exécuter pas à pas. 
+3 petits shell (sans filet car pas de contrôle de paramètre ou autre peuvent faire le travail en automatique)
+
+Ils sont disponible [ici](https://github.com/fran6t/ExhibMyDrone/wiki/Batch-or-script-generate-publishing-sphere) ce sont les commandes qui y figurent que l'on va exécuter pas à pas. 
