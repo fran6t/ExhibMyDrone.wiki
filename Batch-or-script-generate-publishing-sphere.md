@@ -30,6 +30,7 @@ mogrify -resize 256x192 -quality 80 -path "$filesource".d/thmb "$filesource".d/s
 
 echo "zip all file \n"
 zip -r "$filesource".zip "$filesource".jpg "$filesource".d```
+```
 
 minix8000.sh
 
