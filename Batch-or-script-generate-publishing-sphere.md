@@ -1,6 +1,6 @@
 Après avoir obtenu l'image de la sphère, directement de l'export du drone, ou assembléavec hugin a partir des jpg d'origine ou des fichier raw les trois scripts suivants peuvent être utilisé. 
 
-mini.sh 
+Les étapes de ces scripts sont :  
 
 - 1 création d'un sous repertoire du nom de la sphere avec l'extension .d
 - 2 dans le sous repertoire .d la creation d'un sous repertoire src et d'un sous-repertoire thmb
