@@ -11,7 +11,7 @@
 - Open the .zip the name of the .zip must correspond with the name of the .d directory appearing in the zip. For example the zip is called sphere-lac-tordre.zip, inside the zip you must have the directory sphere-lac-tordre.d
 
 ***
-
+french FAQ
 ### Quels fichiers et repertoires pour publier une sphère ?
 
 [Explications structures d'une sphère ici](https://github.com/fran6t/ExhibMyDrone/wiki/Structure-of-sphere)
