@@ -36,8 +36,6 @@ minix8000.sh
 
 ```
 #!/bin/sh
-# Attention à la casse des noms de fichiers jpg doivent être .jpg et pas .JPG
-# Be carefully name of filename jpg must be .jpg not .JPG
 filename=$1
 filesource="${filename%.jpg}"
 file8K="$filesource"8K
@@ -53,26 +51,27 @@ convert "$file8K" -gravity south -extent 8448x4224 "$file8K4K"
 echo "convert $file8K4K -resize 2000x1000 -quality 75 $filesmall \n"
 convert "$file8K4K" -resize 2000x1000 -quality 75 "$filesmall"
 
-#echo "mkdir $filesource.d \n"
-mkdir "$filesource".d
+echo "mkdir $filesource.small.d \n"
+mkdir "$filesource".small.d
 
-#echo "mkdir $filesource.d/tiles \n"
-mkdir "$filesource".d/tiles
+echo "mkdir $filesource.small.d/tiles \n"
+mkdir "$filesource".small.d/tiles
 
-#echo "convert $file8K4K -crop 1024x1024 $filesource.d/tiles/tile_%04d.jpg \n"
-convert "$file8K4K" -crop 528x528 "$filesource".d/tiles/tile_%04d.jpg
+echo "convert $file8K4K -crop 528x528 $filesource.d/tiles/tile_%04d.jpg \n"
+convert "$file8K4K" -crop 528x528 "$filesource".small.d/tiles/tile_%04d.jpg
 
-#echo "mkdir $filesource.d/src \n"
-mkdir "$filesource".d/src
-cp DJI_00* "$filesource".d/src
+echo "mkdir $filesource.d/src \n"
+mkdir "$filesource".small.d/src
+cp DJI_00* "$filesource".small.d/src
 
 echo "mkdir $filesource.d/thmb \n"
-mkdir "$filesource".d/thmb
-mogrify -resize 256x192 -quality 80 -path "$filesource".d/thmb "$filesource".d/src/*.jpg
+mkdir "$filesource".small.d/thmb
+mogrify -resize 256x192 -quality 80 -path "$filesource".small.d/thmb "$filesource".small.d/src/*.jpg
 
 echo "zip all file \n"
-zip -r "$filesource".zip "$filesource".small.jpg "$filesource".d
+zip -r "$filesource".small.zip "$filesource".small.jpg "$filesource".small.d
 
+echo "Pensez à bien nommer les dji_xxxx.JPG avec .jpg en minuscule avant de lancer ce script"
 ```
 
 
