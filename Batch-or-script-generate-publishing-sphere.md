@@ -96,25 +96,27 @@ convert "$file16K" -gravity south -extent 16384x8192 "$file16K8K"
 echo "convert $file16K8K -resize 2000x1000 -quality 75 $filesmall \n"
 convert "$file16K8K" -resize 2000x1000 -quality 75 "$filesmall"
 
-echo "mkdir $filesource.d \n"
-mkdir "$filesource".d
+echo "mkdir $filesource.small.d \n"
+mkdir "$filesource".small.d
 
-echo "mkdir $filesource.d/tiles \n"
-mkdir "$filesource".d/tiles
+echo "mkdir $filesource.small.d/tiles \n"
+mkdir "$filesource".small.d/tiles
 
-echo "convert $file16K8K -crop 1024x1024 $filesource.d/tiles/tile_%04d.jpg \n"
-convert "$file16K8K" -crop 1024x1024 "$filesource".d/tiles/tile_%04d.jpg
+echo "convert $file16K8K -crop 1024x1024 $filesource.small.d/tiles/tile_%04d.jpg \n"
+convert "$file16K8K" -crop 1024x1024 "$filesource".small.d/tiles/tile_%04d.jpg
 
 echo "mkdir $filesource.d/src \n"
-mkdir "$filesource".d/src
-cp DJI_00* "$filesource".d/src
+mkdir "$filesource".small.d/src
+cp DJI_00* "$filesource".small.d/src
 
-echo "mkdir $filesource.d/thmb \n"
-mkdir "$filesource".d/thmb
-mogrify -resize 256x192 -quality 80 -path "$filesource".d/thmb "$filesource".d/src/*.jpg
+echo "mkdir $filesource.small.d/thmb \n"
+mkdir "$filesource".small.d/thmb
+mogrify -resize 256x192 -quality 80 -path "$filesource".small.d/thmb "$filesource".small.d/src/*.jpg
 
 echo "zip all file \n"
-zip -r "$filesource".zip "$filesource".small.jpg "$filesource".d
+zip -r "$filesource".small.zip "$filesource".small.jpg "$filesource".small.d
+
+echo "carefully name original jpg dji DJI_xxxx.JPG with jpg lowercasr DJI_xxxx.jpg"
 ```
 
 ***
