@@ -2,8 +2,8 @@ After obtaining the image of the sphere, directly from the export of the drone, 
 
 The steps of these scripts are:
 
-- 1 Creation of a sub -directory of the name of the Sphere with the extension .D
-- 2 In the sub-directory .D the creation of a SRC sub-directory and a Thmb
+- 1 Creation of a sub -directory of the name of the Sphere with the extension .d
+- 2 In the sub-directory .d the creation of a SRC sub-directory and a Thmb
 - 3 Copy of the 26 .jpg file in the SRC sub -directory
 - 4 Creation of sticker in the THMB Corremy directory at the 26 .jpg files
 - 5 creation of a zip that can be uploaded
