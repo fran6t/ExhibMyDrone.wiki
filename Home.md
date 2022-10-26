@@ -20,6 +20,6 @@ Je décris ici, comment je construit et publie mes sphères.
 
 Une petite démonstration est visible [ici](https://d.wse.fr/ExhibMyDrone/)
 
-Vous pouvez voir aussi la  [la même sphères dans différentes résolutions](https://d.wse.fr/ExhibMyDrone/PanoDrone/#Spheres%2FTest-Raw-Hugin%2FLake%20Tordre)avec tuiles et sans tuile. 
+Vous pouvez voir aussi la  [la même sphères dans différentes résolutions](https://d.wse.fr/ExhibMyDrone/PanoDrone/#Spheres%2FTest-Raw-Hugin%2FLake%20Tordre) avec tuiles et sans tuile. 
 
 ps: Les tuiles permettent un affichage fluide quand il y a un faible débit internet, en effet une images basse résolution est d'abord envoyée au navigateur intenrnet, puis l'image haute résolution et envoyée par petit morceau (les fameuses tuiles)
