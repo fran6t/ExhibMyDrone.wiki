@@ -1,10 +1,25 @@
-Welcome to the ExhibMyDrone wiki!
+Welcome to the ExibMyDrone Wiki
 
-This is for Dji air mini 2 and ExhibMyDrone
-I describe my practice for use Dji mini air 2 and publish sphères and vidéos with ExibMyDrone
+I describe here, how I build and publish my spheres.
 
-Table of contents
+A small demonstration can be seen [here](https://d.wse.fr/ExhibMyDrone/)
 
-FAQ
-How convert .DNG to .jpg 
-How assembly .jpg with Hugin to obtain High Sphere resolution 
+You can also see the [same sphere in different resolutions](https://d.wse.fr/ExhibMyDrone/PanoDrone/#Spheres%2FTest-Raw-Hugin%2FLake%20Tordre) with tiles and without tiles.
+
+ps: The tiles allow a smooth display when there is a low internet speed, indeed a low resolution image is first sent to the intenrnet browser, then the high resolution image and sent by small piece (the famous tiles)
+
+
+
+===
+
+french
+
+Bienvenue sur le Wiki d'ExibMyDrone
+
+Je décris ici, comment je construit et publie mes sphères.
+
+Une petite démonstration est visible [ici](https://d.wse.fr/ExhibMyDrone/)
+
+Vous pouvez voir aussi la  [la même sphères dans différentes résolutions](https://d.wse.fr/ExhibMyDrone/PanoDrone/#Spheres%2FTest-Raw-Hugin%2FLake%20Tordre)avec tuiles et sans tuile. 
+
+ps: Les tuiles permettent un affichage fluide quand il y a un faible débit internet, en effet une images basse résolution est d'abord envoyée au navigateur intenrnet, puis l'image haute résolution et envoyée par petit morceau (les fameuses tuiles)
